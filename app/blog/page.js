@@ -316,13 +316,6 @@ const posts = [
     featured: true,
   },
   {
-    slug: 'hubspot-vs-salesforce-canada',
-    title: 'HubSpot vs Salesforce: Which CRM is Right for Your Canadian Business?',
-    excerpt: 'Comparing HubSpot and Salesforce for Canadian SMBs. Cost, features, and implementation time to help you choose.',
-    category: 'CRM',
-    readTime: '8 min read',
-  },
-  {
     slug: 'what-is-marketing-automation-small-business',
     title: 'What is Marketing Automation and Does Your Business Need It?',
     excerpt: 'Marketing automation explained for small businesses. What it is, how it works, and which platforms to consider.',
