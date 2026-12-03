@@ -32,13 +32,20 @@ export const metadata = {
     url: 'https://www.emergent-logic.ca/services/ai-automation-consulting',
     images: [{ url: 'https://www.emergent-logic.ca/og-image.png', width: 1200, height: 630 }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'AI & Business Automation Consulting Canada | Emergent Logic',
+    description:
+      'AI and business automation consulting for Canadian teams. Improve CRM workflows, lead routing, reporting and repetitive work with human review.',
+    images: ['https://www.emergent-logic.ca/og-image.png'],
+  },
 };
 
 const automationTypes = [
   {
     icon: Database,
     title: 'CRM automation',
-    desc: 'HubSpot, Salesforce, Zoho, or Google Sheets workflows for lead routing, lifecycle updates, owner assignment, task creation, and reporting.',
+    desc: 'HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo or other CRMs, plus Google Sheets workflows for lead routing, lifecycle updates, owner assignment, task creation, and reporting.',
   },
   {
     icon: Mail,
@@ -71,7 +78,7 @@ const processSteps = [
   'Map the manual process, source systems, current bottlenecks, and where human judgment is still required',
   'Define the minimum safe workflow: trigger, data required, decision points, owner, output, and failure path',
   'Clean or create the CRM fields, sheet columns, labels, statuses, and approval properties the workflow needs',
-  'Build the first automation in n8n, HubSpot, Salesforce, Zapier, Make, or custom API code depending on fit',
+  'Build the first automation in n8n, HubSpot, Salesforce, GoHighLevel, Zapier, Make, or custom API code depending on fit',
   'Add guardrails: blocked domains, duplicate checks, approval gates, error logs, notifications, and manual override steps',
   'Test with real scenarios before launch, including bad data, duplicates, no-fit records, and missing fields',
   'Document the workflow and train the operator before expanding into the next automation',
@@ -79,7 +86,7 @@ const processSteps = [
 
 const goodFit = [
   'You have repeatable manual work that happens every week',
-  'You use HubSpot, Salesforce, Zoho, Google Sheets, Gmail, forms, or webhooks',
+  'You use HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo or another CRM, plus Google Sheets, Gmail, forms, or webhooks',
   'You want AI assistance without giving AI uncontrolled authority',
   'You need CRM records, tasks, notes, and reporting to stay clean',
   'You want n8n or another automation layer built with human approval checkpoints',
@@ -108,12 +115,20 @@ const faqs = [
     a: 'Start with one high-frequency, low-risk process: website lead routing, follow-up task creation, CRM cleanup support, Gmail draft creation, intake triage, reporting updates, or support-to-sales handoff.',
   },
   {
-    q: 'Can you connect this to HubSpot or Salesforce?',
-    a: 'Yes. CRM is usually the right system of record for ownership, lifecycle stage, follow-up, reporting, and pipeline visibility, so automation should connect there deliberately.',
+    q: 'Can you connect this to our CRM (HubSpot, GoHighLevel, Salesforce, Zoho CRM or Odoo)?',
+    a: 'Yes. CRM is usually the right system of record for ownership, lifecycle stage, follow-up, reporting, and pipeline visibility, so automation should connect there deliberately. We work with HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs.',
   },
   {
     q: 'How do you avoid automation breaking things?',
     a: 'We build with logs, small batches, approval states, reversible changes, test records, and clear documentation. Automation should reduce risk, not hide it.',
+  },
+  {
+    q: 'What is AI workflow consulting?',
+    a: 'AI workflow consulting maps one repeatable process and decides what AI should prepare, classify, summarize or draft and what a human still approves. We then build that workflow in your CRM or an automation tool such as n8n, Zapier or Make, with logs and documentation your team can follow.',
+  },
+  {
+    q: 'Do you work with businesses in Vancouver and across Canada?',
+    a: 'Yes. Emergent Logic is based in Surrey, BC and works with teams across Greater Vancouver, the Lower Mainland and the rest of Canada. Discovery and delivery run remotely, with on-site sessions in the Lower Mainland when useful.',
   },
 ];
 
@@ -164,7 +179,7 @@ export default function AIAutomationConsultingService() {
           <p className="text-xl text-white/80 mb-8 max-w-3xl">
             Emergent Logic helps Canadian businesses identify, design, and implement practical AI and process automation. We connect CRM, email, forms, reporting, and tools such as n8n with human approval gates—reducing repetitive work while keeping important decisions under your team’s control.
           </p>
-          <p className="text-sm text-violet-100/70 mb-6">Reviewed August 23, 2026</p>
+          <p className="text-sm text-violet-100/70 mb-6">Reviewed December 3, 2026</p>
           <div className="flex flex-col sm:flex-row gap-4">
             <TrackedCTA ctaName="Free CRM Workflow Assessment - AI Automation Hero" destination="lead-follow-up-audit">
               <Link href="/lead-follow-up-audit">
@@ -195,7 +210,7 @@ export default function AIAutomationConsultingService() {
           <div className="flex items-start gap-4">
             <ShieldCheck className="w-8 h-8 text-violet-700 flex-shrink-0 mt-1" />
             <div>
-              <h2 className="text-xl font-bold text-gray-900 mb-2">We automate the workflow, not the judgment.</h2>
+              <h2 className="text-xl font-bold text-gray-900 mb-2">What does AI automation consulting actually automate?</h2>
               <p className="text-gray-700">
                 The safest AI systems prepare, classify, summarize, route, and draft. Humans still approve sensitive actions, live sends, customer-facing decisions, and high-risk updates. That balance is how automation becomes useful without becoming reckless.
               </p>
@@ -206,7 +221,7 @@ export default function AIAutomationConsultingService() {
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">What We Build</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">What AI workflow automation can we build for your team?</h2>
           <p className="text-lg text-gray-600 mb-8">
             We start with practical workflows that remove repeatable manual work and make your CRM more reliable.
           </p>
@@ -226,7 +241,7 @@ export default function AIAutomationConsultingService() {
 
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Build Sequence</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How does an AI automation project run, step by step?</h2>
           <p className="text-lg text-gray-600 mb-8">
             We do not start with a giant automation map. We start with one high-value workflow, make it reliable, then expand.
           </p>
@@ -245,7 +260,7 @@ export default function AIAutomationConsultingService() {
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Good Fit</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Is AI automation consulting a good fit for your business?</h2>
           <div className="grid md:grid-cols-2 gap-4 mb-12">
             {goodFit.map((item) => (
               <div key={item} className="flex items-start gap-3 bg-gray-50 border rounded-xl p-5">
@@ -255,7 +270,7 @@ export default function AIAutomationConsultingService() {
             ))}
           </div>
 
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Not a Good Fit</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">When is AI automation the wrong next step?</h2>
           <div className="grid md:grid-cols-2 gap-4">
             {notFit.map((item) => (
               <div key={item} className="flex items-start gap-3 bg-red-50 border border-red-100 rounded-xl p-5">
@@ -269,7 +284,7 @@ export default function AIAutomationConsultingService() {
 
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Scope and Delivery Plan</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How is an AI automation project scoped and priced?</h2>
           <p className="text-lg text-gray-600 mb-8">
             We scope around one workflow first so the inputs, approvals, failure handling, and acceptance checks remain bounded and testable.
           </p>
@@ -333,6 +348,10 @@ export default function AIAutomationConsultingService() {
             <Link href="/services/crm-integration" className="block bg-white border rounded-xl p-4 hover:shadow-md transition-shadow">
               <p className="font-medium text-violet-700">CRM Integration</p>
               <p className="text-gray-600 text-sm">Connect automation output into CRM ownership and reporting</p>
+            </Link>
+            <Link href="/services/gohighlevel-implementation" className="block bg-white border rounded-xl p-4 hover:shadow-md transition-shadow">
+              <p className="font-medium text-violet-700">GoHighLevel Implementation</p>
+              <p className="text-gray-600 text-sm">Native GoHighLevel workflows for lead capture, follow-up and pipelines</p>
             </Link>
             <Link href="/services/crm-cleanup" className="block bg-white border rounded-xl p-4 hover:shadow-md transition-shadow">
               <p className="font-medium text-violet-700">CRM Cleanup</p>
