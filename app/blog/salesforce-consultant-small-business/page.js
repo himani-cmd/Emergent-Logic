@@ -24,7 +24,7 @@ export const metadata = {
 
 const relatedPosts = [
   { title: 'Salesforce Consultant Near Me: What to Look For', href: '/blog/salesforce-consultant-near-me' },
-  { title: 'HubSpot vs Salesforce: Which CRM is Right?', href: '/blog/hubspot-vs-salesforce-canada' },
+  { title: 'HubSpot vs Salesforce for SMBs: Which CRM Should You Choose?', href: '/blog/hubspot-vs-salesforce-for-smb' },
   { title: 'CRM Freelancer vs Consulting Firm', href: '/blog/crm-freelancer-vs-consulting-firm' },
 ];
 

@@ -9,6 +9,7 @@ const redirects = {
   '/crm-implementation-canada': '/services/crm-implementation',
   '/blog/what-is-crm-implementation-canada': '/services/crm-implementation',
   '/blog/hubspot-admin-support-small-business': '/hubspot-admin-support-canada-us',
+  '/blog/hubspot-vs-salesforce-canada': '/blog/hubspot-vs-salesforce-for-smb',
 };
 
 export function middleware(request) {
@@ -25,5 +26,5 @@ export function middleware(request) {
 }
 
 export const config = {
-  matcher: ['/crm-implementation', '/marketing-automation', '/web-development', '/digital-marketing', '/blog/hubspot-consultant-vancouver', '/crm-implementation-canada', '/blog/what-is-crm-implementation-canada', '/blog/hubspot-admin-support-small-business'],
+  matcher: ['/crm-implementation', '/marketing-automation', '/web-development', '/digital-marketing', '/blog/hubspot-consultant-vancouver', '/crm-implementation-canada', '/blog/what-is-crm-implementation-canada', '/blog/hubspot-admin-support-small-business', '/blog/hubspot-vs-salesforce-canada'],
 };
