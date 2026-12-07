@@ -160,7 +160,7 @@ export default function SalesforceConsulting() {
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">When is Salesforce the right CRM?</h2>
           <p className="text-lg text-gray-600 mb-4">
-            Salesforce is a serious platform for complex sales motions. It can also add cost and administration when the process does not need that depth. Discovery compares Salesforce with supported alternatives and discloses relevant partner relationships before a recommendation is made.
+            Salesforce is a serious platform for complex sales motions. It can also add cost and administration when the process does not need that depth. Discovery compares Salesforce with supported alternatives before a recommendation is made.
           </p>
           <p className="text-lg text-gray-600 mb-4">
             Salesforce can be a fit when the operating model needs a more complex data structure, granular access controls, governed workflows, integrations, or reporting. Those requirements are documented before platform or edition guidance is provided.
