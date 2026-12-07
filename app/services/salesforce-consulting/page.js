@@ -317,7 +317,7 @@ export default function SalesforceConsulting() {
           <div className="space-y-3">
             {[
               'Direct, cross-platform delivery with written scope, testing, and acceptance criteria',
-              'Cross-platform fit review across Salesforce, HubSpot, GoHighLevel, Zoho CRM, Odoo and other CRMs, with any relevant partner relationships disclosed',
+              'Cross-platform fit review across Salesforce, HubSpot, GoHighLevel, Zoho CRM, Odoo and other CRMs',
               'Implementation method selected after requirements, dependencies, and maintainability are understood',
               'Legacy automation reviewed with dependency, test, acceptance, and rollback controls',
               'Scoped delivery from discovery through documented handoff',

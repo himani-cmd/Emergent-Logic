@@ -18,6 +18,11 @@ export const metadata = {
     url: 'https://www.emergent-logic.ca/services/crm-implementation',
     images: [{ url: 'https://www.emergent-logic.ca/og-image.png', width: 1200, height: 630 }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'CRM Implementation Services | Emergent Logic',
+    description: 'CRM implementation planning for Canadian businesses using HubSpot, Salesforce, and Zoho, with written scope and controlled delivery.',
+  },
 };
 
 export default function CRMImplementation() {
@@ -329,12 +334,12 @@ export default function CRMImplementation() {
           </p>
           <div className="space-y-3">
             {[
-              'Multi-platform expertise: HubSpot, Salesforce, and Zoho — we recommend based on your business, not our vendor partnerships',
+              'Multi-platform expertise: HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs — we recommend based on your business',
               'AI-assisted delivery: structured audits, documentation, and QA with human approval for business decisions and production changes',
               'Direct delivery: the people diagnosing the system stay accountable through build and handoff',
               'Clear commercial terms: the proposal lists scope, exclusions, acceptance criteria, and price',
               'Training and documented handoff are included in the agreed implementation scope',
-              'Cross-platform fit review with relevant partner relationships disclosed',
+              'Cross-platform fit review before any platform recommendation',
               'Based in Surrey, BC — serving Greater Vancouver and businesses across Canada',
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-3">
@@ -352,7 +357,7 @@ export default function CRMImplementation() {
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>
           <div className="space-y-6">
             {[
-              { q: 'Which CRM should I choose — HubSpot, Salesforce, or Zoho?', a: 'It depends on process complexity, administration capacity, data, integrations, reporting, and budget. Discovery compares the supported options and discloses relevant partner relationships before a recommendation is made.' },
+              { q: 'Which CRM should I choose — HubSpot, Salesforce, or Zoho?', a: 'It depends on process complexity, administration capacity, data, integrations, reporting, and budget. Discovery compares the supported options before a recommendation is made.' },
               { q: 'Do you work with CRMs other than HubSpot?', a: 'Yes. Emergent Logic implements and cleans up HubSpot, GoHighLevel, Salesforce, Zoho CRM and Odoo, and can support other CRMs. We recommend the tool that fits the team, not the other way round.' },
               { q: 'How long does CRM implementation actually take?', a: 'Timing depends on the number of pipelines, integrations, migration complexity, stakeholder availability, testing, and acceptance criteria. The proposed delivery plan and dependencies are documented before work starts. Data volume and quality matter too: more sources, duplicates, and relationships mean more cleanup and test imports before migration. Team size and the number of roles shape permissions, review cycles, and how much training is needed before launch.' },
               { q: 'What does CRM implementation cost in Canada?', a: 'Pricing is confirmed after discovery. The written proposal defines the deliverables, exclusions, dependencies, approval points, and commercial terms before work begins.' },
