@@ -25,7 +25,7 @@ const canonicalUrl = 'https://www.emergent-logic.ca/crm-consultant-langley';
 
 export const metadata = {
   title: 'CRM Consultant Langley BC',
-  description: 'Langley CRM consultant for HubSpot, Salesforce and Zoho implementation, cleanup, lead routing, reporting, migration planning and team adoption.',
+  description: 'Langley CRM consultant for HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs: implementation, cleanup, lead routing, reporting and training.',
   alternates: {
     canonical: canonicalUrl,
     languages: { 'en-CA': canonicalUrl },
@@ -35,7 +35,7 @@ export const metadata = {
     type: 'website',
     locale: 'en_CA',
     title: 'CRM Consultant Langley | Emergent Logic',
-    description: 'Practical CRM implementation, cleanup, lead routing, reporting, migration planning and team adoption for Langley businesses.',
+    description: 'Langley CRM consultant for HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs: implementation, cleanup, lead routing, reporting and training.',
     url: canonicalUrl,
     siteName: 'Emergent Logic',
     images: [{
@@ -48,7 +48,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'CRM Consultant Langley | Emergent Logic',
-    description: 'CRM implementation, cleanup, lead routing and reporting support for Langley businesses.',
+    description: 'Langley CRM consultant for HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs: implementation, cleanup, lead routing, reporting and training.',
     images: ['https://www.emergent-logic.ca/og-image.png'],
   },
 };
@@ -101,7 +101,19 @@ const platformGuide = [
     platform: 'Zoho CRM',
     bestWhen: 'A smaller team needs practical CRM structure and automation while keeping licensing and administration manageable.',
     focus: 'CRM selection, setup, pipeline design, fields, workflow planning, migration and training.',
-    href: '/services/crm-implementation',
+    href: '/services/zoho-crm-implementation',
+  },
+  {
+    platform: 'GoHighLevel',
+    bestWhen: 'A service business wants CRM, texting, booking and follow-up automation in one place.',
+    focus: 'Pipeline setup, forms and calendars, follow-up automation, texting consent rules and handoff.',
+    href: '/services/gohighlevel-implementation',
+  },
+  {
+    platform: 'Odoo',
+    bestWhen: 'The business wants CRM connected to quoting, inventory, invoicing or other Odoo apps it already runs.',
+    focus: 'CRM pipeline setup, lead-to-quote flow, data migration and connections to the Odoo apps in use.',
+    href: '/services/odoo-implementation',
   },
 ];
 
@@ -131,7 +143,7 @@ const process = [
 const faqs = [
   {
     q: 'What does a CRM consultant in Langley help with?',
-    a: 'A CRM consultant maps your sales, service and follow-up process into a usable system. Work can include CRM selection, HubSpot or Salesforce setup, data cleanup, pipeline design, lead routing, reporting, migration planning, integrations and team training.',
+    a: 'A CRM consultant maps your sales, service and follow-up process into a usable system. Work can include CRM selection, setup in HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo or another CRM, data cleanup, pipeline design, lead routing, reporting, migration planning, integrations and team training.',
   },
   {
     q: 'Do you serve both Langley City and the Township of Langley?',
@@ -139,7 +151,12 @@ const faqs = [
   },
   {
     q: 'Which CRM is best for a Langley small business?',
-    a: 'The right choice depends on the sales process, number of users, reporting needs, integrations, internal admin capacity and budget. HubSpot and Zoho can suit lean teams, while Salesforce can fit businesses with more complex data, access and workflow requirements. We assess the operating requirements before recommending a platform.',
+    a: 'The right choice depends on the sales process, number of users, reporting needs, integrations, internal admin capacity and budget. HubSpot and Zoho can suit lean teams, while Salesforce can fit businesses with more complex data, access and workflow requirements. We assess the operating requirements before recommending a platform. GoHighLevel can suit service businesses that rely on texting and booking, and Odoo can suit businesses that already run quoting, inventory or invoicing in Odoo.',
+  },
+  {
+    q: 'Do you work with Zoho CRM for businesses in Langley and Surrey?',
+    a: 'Yes. Zoho CRM setup, cleanup, migration and workflow work is part of our CRM services for Langley, Surrey and the Fraser Valley, delivered mostly remotely from our base in Surrey. See our Zoho CRM page.',
+    link: { href: '/services/zoho-crm-implementation', label: 'Zoho CRM page' },
   },
   {
     q: 'Should we clean up our CRM before adding automation?',
@@ -169,7 +186,7 @@ const jsonLd = {
       name: 'CRM Consultant Langley | Implementation & Cleanup',
       description: metadata.description,
       inLanguage: 'en-CA',
-      dateModified: '2026-08-22',
+      dateModified: '2026-12-10',
       isPartOf: { '@id': 'https://www.emergent-logic.ca/#website' },
       about: { '@id': `${canonicalUrl}#service` },
       primaryImageOfPage: {
@@ -184,7 +201,7 @@ const jsonLd = {
       '@id': `${canonicalUrl}#service`,
       name: 'CRM Consulting in Langley, BC',
       serviceType: 'CRM implementation, cleanup, lead routing, reporting, migration planning, integration and team adoption consulting',
-      description: 'CRM consulting for businesses in Langley City and the Township of Langley using HubSpot, Salesforce, Zoho CRM and other supported platforms.',
+      description: 'CRM consulting for businesses in Langley City and the Township of Langley using HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other supported platforms.',
       provider: { '@id': 'https://www.emergent-logic.ca/#organization' },
       url: canonicalUrl,
       areaServed: [
@@ -254,7 +271,7 @@ export default function CrmConsultantLangley() {
             CRM consultant in Langley for implementation, cleanup and follow-up
           </h1>
           <p className="mb-8 max-w-3xl text-lg leading-relaxed text-white/80 md:text-xl">
-            Emergent Logic helps Langley businesses implement and clean up CRM systems so lead ownership, follow-up, reporting and handoffs are easier to trust. Work can include HubSpot, Salesforce, Zoho CRM and supported integrations after technical fit is confirmed.
+            Emergent Logic helps Langley businesses implement and clean up CRM systems so lead ownership, follow-up, reporting and handoffs are easier to trust. Work can include HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo or another CRM, plus supported integrations after technical fit is confirmed.
           </p>
           <div className="flex max-w-3xl flex-col gap-4 sm:flex-row sm:flex-wrap">
             <TrackedCTA ctaName="Langley CRM Lead Follow-Up Audit" destination="/lead-follow-up-audit">
@@ -307,7 +324,7 @@ export default function CrmConsultantLangley() {
       <section className="border-y border-[#D0D5DD] bg-[#FBFBFF] py-16">
         <div className="container mx-auto px-4">
           <div className="mb-10 max-w-4xl">
-            <h2 className="mb-4 text-3xl font-bold text-[#101828]">CRM consulting services for Langley businesses</h2>
+            <h2 className="mb-4 text-3xl font-bold text-[#101828]">What CRM services do Langley businesses ask for?</h2>
             <p className="text-lg leading-relaxed text-[#475467]">
               The work starts with the operating problem, not a generic software package. These are the four areas most likely to affect follow-up visibility and CRM adoption.
             </p>
@@ -331,7 +348,7 @@ export default function CrmConsultantLangley() {
       <section className="bg-white py-16">
         <div className="container mx-auto grid gap-10 px-4 lg:grid-cols-[1fr_0.9fr] lg:items-start">
           <div>
-            <h2 className="mb-4 text-3xl font-bold text-[#101828]">Signs the CRM needs attention</h2>
+            <h2 className="mb-4 text-3xl font-bold text-[#101828]">How do you know a CRM needs attention?</h2>
             <p className="mb-6 text-lg leading-relaxed text-[#475467]">
               Many Langley teams do not need a brand-new platform. They need the current process, data and ownership rules made visible before more automation is added.
             </p>
@@ -365,7 +382,7 @@ export default function CrmConsultantLangley() {
         <div className="container mx-auto px-4">
           <div className="mb-8 max-w-4xl">
             <Badge className="mb-4 bg-white text-[#4B37C8] hover:bg-white">Platform decision guide</Badge>
-            <h2 className="mb-4 text-3xl font-bold text-[#101828]">HubSpot, Salesforce or Zoho CRM?</h2>
+            <h2 className="mb-4 text-3xl font-bold text-[#101828]">Which CRM fits a Langley business: HubSpot, GoHighLevel, Salesforce, Zoho CRM or Odoo?</h2>
             <p className="text-lg leading-relaxed text-[#475467]">
               Platform selection should reflect the workflow, data model, reporting expectations, integrations, budget and the team's ability to administer the system after launch.
             </p>
@@ -393,7 +410,7 @@ export default function CrmConsultantLangley() {
             </table>
           </div>
           <p className="mt-4 text-sm text-[#667085]">
-            This guide is directional. A platform recommendation is made only after the required workflow, data, integrations and administration model are understood.
+            This guide is directional. A platform recommendation is made only after the required workflow, data, integrations and administration model are understood. Other CRMs can be reviewed during discovery.
           </p>
         </div>
       </section>
@@ -401,7 +418,7 @@ export default function CrmConsultantLangley() {
       <section className="bg-white py-16">
         <div className="container mx-auto px-4">
           <div className="mb-10 max-w-4xl">
-            <h2 className="mb-4 text-3xl font-bold text-[#101828]">How the Langley CRM consulting process works</h2>
+            <h2 className="mb-4 text-3xl font-bold text-[#101828]">How does CRM consulting work for a Langley business?</h2>
             <p className="text-lg leading-relaxed text-[#475467]">
               The delivery path is designed to make decisions, approvals and acceptance evidence clear before production systems are changed.
             </p>
@@ -422,7 +439,7 @@ export default function CrmConsultantLangley() {
         <div className="container mx-auto grid gap-8 px-4 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <div>
             <MapPin className="mb-4 h-9 w-9 text-[#C7D7FE]" />
-            <h2 className="mb-3 text-3xl font-bold">Local context, practical delivery</h2>
+            <h2 className="mb-3 text-3xl font-bold">Do you work with Langley businesses in person or remotely?</h2>
           </div>
           <div className="space-y-4 text-lg leading-relaxed text-white/80">
             <p>
@@ -430,6 +447,9 @@ export default function CrmConsultantLangley() {
             </p>
             <p>
               Local does not mean claiming an office in Langley. It means working in the same time zone, understanding the practical constraints of Canadian small and mid-sized businesses, and defining when an in-person session is actually useful.
+            </p>
+            <p>
+              If you are looking for a Langley business consultant, our focus is the sales, follow-up and reporting systems — the CRM and the processes around it — not accounting, legal or general management advice.
             </p>
           </div>
         </div>
@@ -504,7 +524,15 @@ export default function CrmConsultantLangley() {
               {faqs.map((faq) => (
                 <article key={faq.q} className="py-6">
                   <h3 className="mb-3 text-xl font-bold text-[#101828]">{faq.q}</h3>
-                  <p className="leading-relaxed text-[#475467]">{faq.a}</p>
+                  <p className="leading-relaxed text-[#475467]">
+                    {faq.link ? (
+                      <>
+                        {faq.a.slice(0, faq.a.lastIndexOf(faq.link.label))}
+                        <Link href={faq.link.href} className="font-semibold text-[#4B37C8] hover:underline">{faq.link.label}</Link>
+                        {faq.a.slice(faq.a.lastIndexOf(faq.link.label) + faq.link.label.length)}
+                      </>
+                    ) : faq.a}
+                  </p>
                 </article>
               ))}
             </div>
@@ -525,7 +553,7 @@ export default function CrmConsultantLangley() {
               </a>
             </Button>
           </TrackedCTA>
-          <p className="mt-5 text-sm text-white/60">Page reviewed August 2026.</p>
+          <p className="mt-5 text-sm text-white/60">Page reviewed December 2026.</p>
         </div>
       </section>
 
