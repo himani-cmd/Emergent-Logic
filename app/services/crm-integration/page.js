@@ -18,6 +18,12 @@ export const metadata = {
     url: 'https://www.emergent-logic.ca/services/crm-integration',
     images: [{ url: 'https://www.emergent-logic.ca/og-image.png', width: 1200, height: 630 }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'CRM Integration Services: Zapier, Make, Celigo, Boomi',
+    description: 'Connect your CRM to your ERP, accounting, forms and email. We build tested integrations with Zapier, Make, n8n, Celigo, Boomi, native connectors and APIs.',
+    images: ['https://www.emergent-logic.ca/og-image.png'],
+  },
 };
 
 const faqs = [
@@ -25,7 +31,7 @@ const faqs = [
   { q: 'Should we use a native integration, Zapier, Make, n8n, or custom code?', a: 'The choice depends on connector coverage, data volume, transformation logic, latency, monitoring, security, and internal support capacity. Technical discovery is used to confirm the smallest maintainable approach that meets the requirement.' },
   { q: 'Can you review an existing CRM integration?', a: 'Yes. A review can inventory current connectors, triggers, field mappings, credentials, failure paths, duplicate controls, and documentation before a repair or replacement is proposed.' },
   { q: 'How are errors and sync failures handled?', a: 'The agreed design can include validation, retries, logging, alerts, exception ownership, and a recovery runbook. The exact controls depend on the platform and the operational impact of a failed sync.' },
-  { q: 'What CRMs and tools can be integrated?', a: 'Work can involve HubSpot, Salesforce, Zoho, Lofty, Manychat, supported native connectors, Zapier, Make, n8n, webhooks, or REST APIs. Exact platform, licence, connector, and data-access fit is confirmed during discovery rather than assumed.' },
+  { q: 'What CRMs and tools can be integrated?', a: 'Work can involve HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo, Lofty, Manychat, supported native connectors, Zapier, Make, n8n, webhooks, or REST APIs. Exact platform, licence, connector, and data-access fit is confirmed during discovery rather than assumed.' },
   { q: 'Can Manychat leads be connected to a CRM?', a: 'Manychat can pass approved lead data to supported CRMs through native connections, Zapier, or HTTPS requests on eligible plans. The design should define consent, identity matching, ownership, duplicate handling, and the follow-up action before activation.' },
   { q: 'Can Lofty connect to other systems through Zapier?', a: 'Lofty supports defined Zapier triggers and actions, but its official guidance says Zapier is not a general two-way sync. The required lead or transaction workflow must be checked against current supported actions, account-level access, duplicate rules, and API limits.' },
   { q: 'Does HubSpot integrate with NetSuite?', a: 'Yes. HubSpot publishes a NetSuite integration that can sync contacts, companies, deals, products, orders and invoices one-way or two-way (HubSpot Knowledge Base, updated March 2026). Some setups also use middleware for extra rules. We help plan which records sync and who owns them.' },
@@ -42,7 +48,7 @@ const jsonLd = {
       url: 'https://www.emergent-logic.ca/services/crm-integration',
       name: 'CRM Integration Services Canada',
       description: metadata.description,
-      dateModified: '2026-10-22',
+      dateModified: '2026-12-10',
       isPartOf: { '@id': 'https://www.emergent-logic.ca/#website' },
       about: { '@id': 'https://www.emergent-logic.ca/services/crm-integration#service' },
     },
@@ -83,10 +89,10 @@ export default function CRMIntegration() {
             CRM Integration Services for Canadian Teams
           </h1>
           <p className="text-xl text-white/80 mb-8 max-w-3xl">
-            Your CRM should not be an island. We connect HubSpot, Salesforce, and Zoho to your accounting software, phone system, website, calendar, email, and marketing tools &mdash; so data flows where it needs to and your team stops copying records between tabs.
+            Your CRM should not be an island. We connect HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs to your accounting software, phone system, website, calendar, email, and marketing tools &mdash; so data flows where it needs to and your team stops copying records between tabs.
           </p>
           <p className="mb-6 text-lg text-white/80">Planning an ERP connection? Read our <Link href="/blog/crm-erp-integration-guide" className="underline font-medium">CRM ERP integration guide</Link>. Manufacturer or distributor? See <Link href="/industries/manufacturing-distribution" className="underline font-medium">CRM for manufacturers and distributors</Link>.</p>
-          <p className="mb-6 text-sm font-semibold text-pink-200">Reviewed September 16, 2026</p>
+          <p className="mb-6 text-sm font-semibold text-pink-200">Reviewed December 10, 2026</p>
           <div className="flex flex-col sm:flex-row gap-4">
             <TrackedCTA ctaName="Free CRM Workflow Assessment - Integration Hero" destination="lead-follow-up-audit">
               <Link href="/lead-follow-up-audit">
@@ -325,7 +331,7 @@ export default function CRMIntegration() {
               'Right tool for the job: native, middleware, or custom &mdash; we pick what fits, not what we sell',
               'Error handling, retries, logging, and alerting defined according to operational risk',
               'Architecture and runbook deliverables defined in the written scope',
-              'Platform fit confirmed across HubSpot, Salesforce, Zoho, and supported connected systems',
+              'Platform fit confirmed across HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and supported connected systems',
               'Scope and commercial terms confirmed before work starts',
               'Based in Surrey, BC — serving Greater Vancouver and businesses across Canada',
             ].map((item, i) => (
