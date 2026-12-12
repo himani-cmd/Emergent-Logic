@@ -21,6 +21,11 @@ export const metadata = {
     url: 'https://www.emergent-logic.ca/hubspot-consultant-vancouver',
     images: [{ url: 'https://www.emergent-logic.ca/og-image.png', width: 1200, height: 630 }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'HubSpot Consultant Vancouver | Emergent Logic',
+    description: 'HubSpot consultant for Vancouver teams needing CRM setup, cleanup, migration, workflow repair, or help finishing an incomplete implementation.',
+  },
 };
 
 const services = [
@@ -41,7 +46,7 @@ const hubs = [
 
 const reasons = [
   'Local presence — we serve Metro Vancouver from our Surrey, BC office',
-  'Listed in HubSpot’s public Solutions Directory as a Solutions Partner',
+  'Listed in HubSpot’s Solutions directory (no partner tier claimed)',
   'AI-assisted analysis with human review before high-impact changes',
   'Process, ownership, and reporting rules are defined before automation',
   'Practical scope and transparent estimates before work starts',

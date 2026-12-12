@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: 'Is Emergent Logic a HubSpot Solutions Partner?',
-    a: 'Yes. Emergent Logic is listed in HubSpot’s public Solutions Directory as a Solutions Partner. The specific HubSpot tier, features, and services required for an engagement are still confirmed during discovery.',
+    a: 'No. Emergent Logic is listed in HubSpot’s Solutions directory; we do not claim a HubSpot partner tier. The specific HubSpot tier, features, and services required for an engagement are confirmed during discovery.',
   },
   {
     q: 'Can you implement a new HubSpot portal?',
@@ -148,7 +148,7 @@ export default function HubSpotImplementationPage() {
               </TrackedCTA>
             </div>
             <div className="mt-8 grid gap-3 text-sm text-slate-300 sm:grid-cols-2">
-              {['Listed HubSpot Solutions Partner', 'Full HubSpot implementation', 'Content Hub and CMS customization', 'Custom integrations and migration'].map((item) => (
+              {['Listed in HubSpot’s Solutions directory', 'Full HubSpot implementation', 'Content Hub and CMS customization', 'Custom integrations and migration'].map((item) => (
                 <span key={item} className="inline-flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-emerald-400" aria-hidden="true" />{item}</span>
               ))}
             </div>
@@ -188,7 +188,7 @@ export default function HubSpotImplementationPage() {
             <p className="text-sm font-semibold text-indigo-700">FULL-SERVICE HUBSPOT DELIVERY</p>
             <h2 className="mt-2 text-2xl font-bold sm:text-3xl">Implementation should connect the CRM, website, and operating process</h2>
             <p className="mt-4 max-w-3xl leading-7 text-slate-600">
-              Emergent Logic is listed in HubSpot’s public Solutions Directory as a Solutions Partner. We bring CRM configuration, Content Hub and CMS work, data migration, automation, integrations, reporting, testing, training, and documented handoff into one controlled implementation path.
+              Emergent Logic is listed in HubSpot’s Solutions directory; we do not claim a HubSpot partner tier. We bring CRM configuration, Content Hub and CMS work, data migration, automation, integrations, reporting, testing, training, and documented handoff into one controlled implementation path.
             </p>
           </div>
         </div>

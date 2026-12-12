@@ -19,11 +19,45 @@ export const metadata = {
     url: 'https://www.emergent-logic.ca/services/hubspot-consulting',
     images: [{ url: 'https://www.emergent-logic.ca/og-image.png', width: 1200, height: 630 }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'HubSpot Consulting Canada | Emergent Logic',
+    description: 'HubSpot consulting for Canadian businesses. Portal setup, workflows, reporting, integrations, training, and controlled handoff.',
+  },
+};
+
+const faqs = [
+  { q: 'How long does a HubSpot implementation take?', a: 'Timing depends on data, licensing, integrations, stakeholder availability, testing, and acceptance criteria. The proposed delivery plan and dependencies are documented before work starts.' },
+  { q: 'Which HubSpot tier do I need?', a: 'It depends on what you are trying to accomplish. Sales Hub Starter works for small teams that need a basic pipeline and sequences. Sales Hub Professional is the sweet spot for most growing teams that need workflows and custom reporting. Enterprise is required for predictive scoring, advanced permissions, and large-scale ABM. We help you make the call during the discovery audit so you do not overpay or underbuy.' },
+  { q: 'Can you fix a portal someone else built?', a: 'Yes. The first step is an audit of the existing setup, followed by documentation of what is active, broken, unused, or risky. The proposal then identifies what can be retained and what needs controlled rebuilding.' },
+  { q: 'Do you handle data migrations into HubSpot?', a: 'A migration scope can cover Salesforce, Pipedrive, Zoho, Monday, spreadsheets, and other exportable sources. The exact plan depends on available fields, associations, activities, API access, and validation requirements.' },
+  { q: 'Do you also work with GoHighLevel, Salesforce, Zoho CRM or Odoo?', a: 'Yes. Emergent Logic also implements and cleans up GoHighLevel, Salesforce, Zoho CRM and Odoo, and can support other CRMs. If HubSpot is not the right fit for your process, we say so during discovery.', platformLinks: true },
+  { q: 'Do you train our team on HubSpot?', a: 'Role-based training and written documentation can be included for sales, marketing, service, and admin users. The audience, data access, recordings, and handoff materials are confirmed in the proposal.' },
+  { q: 'What if our needs change after launch?', a: 'The proposal defines the post-launch support window. New workflows, reporting changes, or ongoing administration are scoped separately when they fall outside the agreed work.' },
+  { q: 'Is Emergent Logic a HubSpot Solutions Partner?', a: 'No. Emergent Logic Consulting is listed in HubSpot’s Solutions directory, but we are not a HubSpot Solutions Partner and do not claim a partner tier. Our team holds three HubSpot Academy certifications (Marketing Hub Implementation, Marketing Software, Social Media Marketing); these are individual course certifications, not partner status. We are based in Surrey, BC and work with HubSpot teams across Canada.' },
+];
+
+const platformLinks = [
+  { label: 'GoHighLevel', href: '/services/gohighlevel-implementation' },
+  { label: 'Salesforce', href: '/services/salesforce-consulting' },
+  { label: 'Zoho CRM', href: '/services/zoho-crm-implementation' },
+  { label: 'Odoo', href: '/services/odoo-implementation' },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
 };
 
 export default function HubSpotConsulting() {
   return (
     <main className="min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar />
 
       {/* Hero */}
@@ -38,6 +72,7 @@ export default function HubSpotConsulting() {
           <p className="text-xl text-white/80 mb-8 max-w-3xl">
             HubSpot portal configuration, pipeline design, workflow automation, custom reporting, and integrations with direct delivery and written scope. Timing is confirmed after discovery.
           </p>
+          <p className="text-sm text-white/60 mb-6">Reviewed December 7, 2026</p>
           <div className="flex flex-col sm:flex-row gap-4">
             <TrackedCTA ctaName="Book a CRM Consultation" destination="calendly">
               <a href="https://calendly.com/emergent-logic/30min" target="_blank" rel="noopener noreferrer">
@@ -56,7 +91,7 @@ export default function HubSpotConsulting() {
             <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-orange-300" /> Scope-based delivery plan</div>
             <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-orange-300" /> Written proposal after discovery</div>
             <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-orange-300" /> Scope matched to licensed Hubs</div>
-            <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-orange-300" /> Listed HubSpot Solutions Partner</div>
+            <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-orange-300" /> Listed in HubSpot&apos;s Solutions directory</div>
           </div>
         </div>
       </section>
@@ -64,7 +99,7 @@ export default function HubSpotConsulting() {
       {/* The HubSpot Problem */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">HubSpot Is Powerful. But Only If It Is Set Up Right.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Why does HubSpot need to be set up properly?</h2>
           <p className="text-lg text-gray-600 mb-4">
             HubSpot markets itself as an easy-to-use CRM. And it is — for basic contact storage. But the moment you need custom pipelines, multi-stage workflows, lead scoring, email automation, account-based selling, or reporting that goes beyond defaults, HubSpot becomes complex. Fast.
           </p>
@@ -83,7 +118,7 @@ export default function HubSpotConsulting() {
       {/* Who This Is For */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Who This Service Fits</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Who is HubSpot consulting for?</h2>
           <p className="text-lg text-gray-600 mb-8">
             This service is designed for teams in the following situations.
           </p>
@@ -113,7 +148,7 @@ export default function HubSpotConsulting() {
       {/* What We Do */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Our HubSpot Consulting Includes</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What does HubSpot consulting include?</h2>
           <p className="text-lg text-gray-600 mb-8">
             A full implementation can cover initial portal setup, automation, reporting, migration, and training. The final scope is written around the team&apos;s actual process and HubSpot tier.
           </p>
@@ -141,7 +176,7 @@ export default function HubSpotConsulting() {
       {/* HubSpot Hubs */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Match the Scope to the Hub and Tier</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Which HubSpot Hubs and tiers can a scope cover?</h2>
           <p className="text-lg text-gray-600 mb-8">
             HubSpot has multiple Hubs and tiers, each with different capabilities and configuration requirements. Platform fit is confirmed during discovery.
           </p>
@@ -166,7 +201,7 @@ export default function HubSpotConsulting() {
       {/* Process */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How We Work</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How does a HubSpot project with Emergent Logic work?</h2>
           <p className="text-lg text-gray-600 mb-8">
             Our standard proposal uses three controlled phases, with dependencies and acceptance criteria documented before work starts.
           </p>
@@ -193,7 +228,7 @@ export default function HubSpotConsulting() {
       {/* Scope */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Scope and Delivery Plan</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How are scope, price and timing confirmed?</h2>
           <p className="text-lg text-gray-600 mb-8">
             Projects use written pricing and scope before work starts. Any requested change is documented with its impact before implementation continues.
           </p>
@@ -215,18 +250,18 @@ export default function HubSpotConsulting() {
       {/* Why Us */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Emergent Logic Brings to HubSpot Work</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What does Emergent Logic bring to HubSpot work?</h2>
           <p className="text-lg text-gray-600 mb-8">
             Emergent Logic is listed in HubSpot&apos;s public Solutions Directory while retaining a cross-platform view of CRM fit and scope.
           </p>
           <div className="space-y-3">
             {[
               'Direct delivery with written scope, testing, and acceptance criteria',
-              'Cross-platform fit discussions across HubSpot, Salesforce, and Zoho with relevant partner relationships disclosed',
+              'Cross-platform fit discussions across HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs',
               'AI-assisted checks help surface configuration, data, and workflow risks before approved changes begin',
               'Training, documentation, and support are included when defined in the written scope',
               'Fixed-price options with change control before out-of-scope work begins',
-              'HubSpot Solutions Partner status stated without invented tiers, certifications, reviews, or results',
+              'Listed in HubSpot’s Solutions directory — no partner tier, reviews or results claimed',
               'Based in Surrey, BC — serving Greater Vancouver and businesses across Canada',
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-3">
@@ -245,18 +280,21 @@ export default function HubSpotConsulting() {
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>
           <div className="space-y-6">
-            {[
-              { q: 'How long does a HubSpot implementation take?', a: 'Timing depends on data, licensing, integrations, stakeholder availability, testing, and acceptance criteria. The proposed delivery plan and dependencies are documented before work starts.' },
-              { q: 'Which HubSpot tier do I need?', a: 'It depends on what you are trying to accomplish. Sales Hub Starter works for small teams that need a basic pipeline and sequences. Sales Hub Professional is the sweet spot for most growing teams that need workflows and custom reporting. Enterprise is required for predictive scoring, advanced permissions, and large-scale ABM. We help you make the call during the discovery audit so you do not overpay or underbuy.' },
-              { q: 'Can you fix a portal someone else built?', a: 'Yes. The first step is an audit of the existing setup, followed by documentation of what is active, broken, unused, or risky. The proposal then identifies what can be retained and what needs controlled rebuilding.' },
-              { q: 'Do you handle data migrations into HubSpot?', a: 'A migration scope can cover Salesforce, Pipedrive, Zoho, Monday, spreadsheets, and other exportable sources. The exact plan depends on available fields, associations, activities, API access, and validation requirements.' },
-              { q: 'Do you train our team on HubSpot?', a: 'Role-based training and written documentation can be included for sales, marketing, service, and admin users. The audience, data access, recordings, and handoff materials are confirmed in the proposal.' },
-              { q: 'What if our needs change after launch?', a: 'The proposal defines the post-launch support window. New workflows, reporting changes, or ongoing administration are scoped separately when they fall outside the agreed work.' },
-              { q: 'Are you a HubSpot Solutions Partner?', a: 'Yes. Emergent Logic Consulting is listed in HubSpot’s public Solutions Directory as a Solutions Partner. We do not claim a tier, accreditation, certification, review history, or client result beyond what the directory and our own public evidence support.' },
-            ].map((item, i) => (
+            {faqs            .map((item, i) => (
               <div key={i} className="bg-white p-6 rounded-xl border">
                 <h3 className="font-bold text-gray-900 mb-2">{item.q}</h3>
                 <p className="text-gray-600">{item.a}</p>
+                {item.platformLinks && (
+                  <p className="text-gray-600 mt-2">
+                    See:{' '}
+                    {platformLinks.map((link, j) => (
+                      <span key={link.href}>
+                        <Link href={link.href} className="text-violet-600 hover:underline">{link.label}</Link>
+                        {j < platformLinks.length - 1 ? ' · ' : ''}
+                      </span>
+                    ))}
+                  </p>
+                )}
               </div>
             ))}
           </div>
