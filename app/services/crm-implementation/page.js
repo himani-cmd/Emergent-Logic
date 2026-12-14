@@ -9,25 +9,48 @@ import { ArrowRight, CheckCircle, Database, Clock, DollarSign, Users, Zap, Shiel
 
 export const metadata = {
   title: 'CRM Implementation Services Canada',
-  description: 'CRM implementation for HubSpot, Salesforce, and Zoho: pipelines, automation, dashboards, migration, and training for growing teams.',
+  description: 'CRM implementation for HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs: pipelines, automation, dashboards, migration and training.',
   alternates: { canonical: 'https://www.emergent-logic.ca/services/crm-implementation' },
   robots: { index: true, follow: true },
   openGraph: {
     title: 'CRM Implementation Services | Emergent Logic',
-    description: 'CRM implementation planning for Canadian businesses using HubSpot, Salesforce, and Zoho, with written scope and controlled delivery.',
+    description: 'CRM implementation planning for Canadian businesses using HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo or other CRMs, with written scope and controlled delivery.',
     url: 'https://www.emergent-logic.ca/services/crm-implementation',
     images: [{ url: 'https://www.emergent-logic.ca/og-image.png', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CRM Implementation Services | Emergent Logic',
-    description: 'CRM implementation planning for Canadian businesses using HubSpot, Salesforce, and Zoho, with written scope and controlled delivery.',
+    title: 'CRM Implementation Services Canada | Emergent Logic',
+    description: 'CRM implementation planning for Canadian businesses using HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo or other CRMs, with written scope and controlled delivery.',
   },
+};
+
+const faqs = [
+  { q: 'Which CRM should I choose — HubSpot, GoHighLevel, Salesforce, Zoho CRM or Odoo?', a: 'It depends on process complexity, administration capacity, data, integrations, reporting, and budget. Discovery compares the supported options, including any CRM your team already uses, before a recommendation is made.' },
+  { q: 'Do you work with CRMs other than HubSpot?', a: 'Yes. Emergent Logic implements and cleans up HubSpot, GoHighLevel, Salesforce, Zoho CRM and Odoo, and can support other CRMs. We recommend the tool that fits the team, not the other way round.' },
+  { q: 'How long does CRM implementation actually take?', a: 'Timing depends on the number of pipelines, integrations, migration complexity, stakeholder availability, testing, and acceptance criteria. The proposed delivery plan and dependencies are documented before work starts. Data volume and quality matter too: more sources, duplicates, and relationships mean more cleanup and test imports before migration. Team size and the number of roles shape permissions, review cycles, and how much training is needed before launch.' },
+  { q: 'What does CRM implementation cost in Canada?', a: 'Pricing is confirmed after discovery. The written proposal defines the deliverables, exclusions, dependencies, approval points, and commercial terms before work begins.' },
+  { q: 'Will my team actually use the CRM after launch?', a: 'No consultant can guarantee adoption. The implementation is designed around daily user workflows and can include role-based training, usage checks, and a documented adoption plan to reduce avoidable friction.' },
+  { q: 'Do you migrate data from our old CRM or spreadsheets?', a: 'Data migration can be included when scoped. The plan covers export, field mapping, deduplication, validation, test imports, rollback, and final approval before production migration.' },
+  { q: 'What happens after launch?', a: 'The proposal defines any post-launch support, monitoring, documentation, and training included in the engagement. Ongoing administration or additional changes are scoped separately when needed.' },
+  { q: 'Do you work with companies outside of British Columbia?', a: 'Yes. Emergent Logic is based in Surrey, BC, and offers remote delivery across Canada and for selected US engagements when platform, scope, and compliance requirements fit.' },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': 'https://www.emergent-logic.ca/services/crm-implementation#faq',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
 };
 
 export default function CRMImplementation() {
   return (
     <main className="min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Navbar />
 
       {/* Hero */}
@@ -40,7 +63,7 @@ export default function CRMImplementation() {
             CRM Implementation Built Around Your Sales Process
           </h1>
           <p className="text-xl text-white/80 mb-8 max-w-3xl">
-            We scope HubSpot, Salesforce, and Zoho implementations for Canadian businesses around the sales process, data, reporting, automation, and training requirements. Timing is confirmed after discovery.
+            We scope HubSpot, GoHighLevel, Salesforce, Zoho CRM and Odoo implementations for Canadian businesses, and review other CRMs your team already uses, around the sales process, data, reporting, automation, and training requirements. Timing is confirmed after discovery.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <TrackedCTA ctaName="Book a CRM Consultation" destination="calendly">
@@ -59,7 +82,7 @@ export default function CRMImplementation() {
           <div className="mt-8 flex flex-wrap gap-6 text-white/70 text-sm">
             <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-violet-300" /> Scope-based delivery plan</div>
             <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-violet-300" /> Clear scope before build</div>
-            <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-violet-300" /> HubSpot, Salesforce, or Zoho</div>
+            <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-violet-300" /> HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo</div>
             <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-violet-300" /> Direct delivery, no hidden handoff</div>
           </div>
         </div>
@@ -95,7 +118,7 @@ export default function CRMImplementation() {
           </p>
           <div className="grid md:grid-cols-2 gap-6">
             {[
-              { title: 'New CRM buyers', desc: 'You just purchased HubSpot, Salesforce, or Zoho and want it set up properly from day one. You do not want to spend three months figuring it out yourself, and you do not want to waste your subscription paying for software your team is not actually using.' },
+              { title: 'New CRM buyers', desc: 'You just purchased HubSpot, GoHighLevel, Salesforce, Zoho CRM or Odoo and want it set up properly from day one. You do not want to spend three months figuring it out yourself, and you do not want to waste your subscription paying for software your team is not actually using.' },
               { title: 'Scaling sales teams', desc: 'Your team is growing past five reps and spreadsheets are no longer cutting it. You need a system that gives every rep the same playbook, lets your sales leader forecast accurately, and shows leadership where revenue is actually coming from.' },
               { title: 'Failed or stalled implementations', desc: 'You already tried setting up your CRM — maybe in-house, maybe with a freelancer — and it stalled. Your data is messy, your team is frustrated, half the workflows are broken. You need someone to take it from where it is and finish the job.' },
               { title: 'CRM migrations and switches', desc: 'You are moving from one CRM to another or consolidating multiple tools. You need a controlled plan for backups, field mapping, test imports, integration dependencies, validation, rollback, and final approval.' },
@@ -129,7 +152,7 @@ export default function CRMImplementation() {
             When a business searches for a <Link href="/blog/crm-consultant-near-me" className="text-violet-700 hover:underline font-medium">CRM consultant near me</Link>, the real need is usually not geography. It is trust, direct access, and someone who can understand the sales process without turning discovery into an open-ended software exercise.
           </p>
           <p className="text-lg text-gray-600 mb-6">
-            We are based in Surrey, BC and support businesses across Greater Vancouver, Canada, and remote North American teams. For local companies in <Link href="/crm-consultant-langley" className="text-violet-700 hover:underline font-medium">Langley</Link>, <Link href="/crm-consultant-coquitlam" className="text-violet-700 hover:underline font-medium">Coquitlam</Link>, Abbotsford, <Link href="/crm-consultant-vancouver" className="text-violet-700 hover:underline font-medium">Vancouver</Link>, Burnaby, and Surrey, most CRM work can be delivered quickly over calls and shared screens while still keeping local context.
+            We are based in Surrey, BC and support businesses across Greater Vancouver, Canada, and remote North American teams. For local companies in <Link href="/crm-consultant-langley" className="text-violet-700 hover:underline font-medium">Langley</Link>, <Link href="/crm-consultant-coquitlam" className="text-violet-700 hover:underline font-medium">Coquitlam</Link>, <Link href="/crm-consultant-abbotsford" className="text-violet-700 hover:underline font-medium">Abbotsford</Link>, <Link href="/crm-consultant-vancouver" className="text-violet-700 hover:underline font-medium">Vancouver</Link>, Burnaby, and Surrey, most CRM work can be delivered quickly over calls and shared screens while still keeping local context.
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             {[
@@ -149,7 +172,7 @@ export default function CRMImplementation() {
       {/* Industries */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Industry-Specific CRM Requirements</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How Do CRM Requirements Differ by Industry?</h2>
           <p className="text-lg text-gray-600 mb-8">
             Each sector has a different pipeline shape, compliance context, and reporting need. The implementation starts by mapping those requirements instead of forcing every business into one template.
           </p>
@@ -158,7 +181,7 @@ export default function CRMImplementation() {
               { icon: Briefcase, name: 'Professional Services', desc: 'Consultancies, agencies, accounting and legal firms.' },
               { icon: Building2, name: 'B2B SaaS & Tech', desc: 'Software companies with subscription and renewal motions.' },
               { icon: Hammer, name: 'Construction & Trades', desc: 'Project-based pipelines with long sales cycles.' },
-              { icon: Stethoscope, name: 'Healthcare & MedTech', desc: 'PIPEDA-compliant patient and provider workflows.' },
+              { icon: Stethoscope, name: 'Healthcare & MedTech', desc: 'PIPEDA-aware patient and provider workflows.' },
               { icon: GraduationCap, name: 'Education & EdTech', desc: 'Enrolment funnels, B2B partnerships, and renewals.' },
               { icon: ShoppingBag, name: 'eCommerce & D2C', desc: 'Wholesale, B2B accounts, and high-value customer ops.' },
             ].map((item, i) => (
@@ -175,7 +198,7 @@ export default function CRMImplementation() {
       {/* Common Mistakes */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Common CRM Implementation Mistakes</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Are the Most Common CRM Implementation Mistakes?</h2>
           <p className="text-lg text-gray-600 mb-8">
             Common CRM rollout risks include weak process mapping, dirty source data, unclear ownership, limited training, and reporting added too late. The delivery plan addresses these risks before build work starts.
           </p>
@@ -205,7 +228,7 @@ export default function CRMImplementation() {
       {/* What We Do */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Is Included in Our CRM Implementation</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Is Included in a CRM Implementation?</h2>
           <p className="text-lg text-gray-600 mb-8">
             The modules below can be included in a CRM implementation. The written proposal confirms exactly which modules, dependencies, and acceptance criteria are in scope.
           </p>
@@ -231,7 +254,7 @@ export default function CRMImplementation() {
       {/* Process */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Process: Audit, Build, Launch</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How Does a CRM Implementation Project Run?</h2>
           <p className="text-lg text-gray-600 mb-8">
             The standard proposal uses three controlled phases. The delivery plan is confirmed after data, integrations, stakeholder availability, testing, and acceptance criteria are clear.
           </p>
@@ -267,7 +290,7 @@ export default function CRMImplementation() {
       {/* Scope and delivery */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Scope and Delivery Plan</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How Are Timing and Scope Confirmed?</h2>
           <p className="text-lg text-gray-600 mb-8">
             Timing and commercial terms depend on the agreed scope. The proposal documents phases, dependencies, approval points, acceptance checks, and change control.
           </p>
@@ -289,7 +312,7 @@ export default function CRMImplementation() {
       {/* Comparison */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Emergent Logic vs. The Alternatives</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">How Does Emergent Logic Compare With a Freelancer or a Big Agency?</h2>
           <div className="bg-white rounded-2xl border overflow-hidden">
             <table className="w-full text-left">
               <thead className="bg-gray-50">
@@ -330,7 +353,7 @@ export default function CRMImplementation() {
             Emergent Logic is focused on CRM implementation, cleanup, reporting, and guarded automation rather than general marketing services.
           </p>
           <p className="text-lg text-gray-600 mb-8">
-            For local teams comparing options, we also support nearby businesses looking for a <Link href="/crm-consultant-langley" className="text-violet-700 font-medium hover:text-violet-900 underline underline-offset-4">CRM consultant in Langley</Link>, Surrey, Coquitlam, Abbotsford, and the wider Greater Vancouver region.
+            For local teams comparing options, we also support nearby businesses looking for a <Link href="/crm-consultant-langley" className="text-violet-700 font-medium hover:text-violet-900 underline underline-offset-4">CRM consultant in Langley</Link>, Surrey, <Link href="/crm-consultant-coquitlam" className="text-violet-700 font-medium hover:text-violet-900 underline underline-offset-4">Coquitlam</Link>, <Link href="/crm-consultant-abbotsford" className="text-violet-700 font-medium hover:text-violet-900 underline underline-offset-4">Abbotsford</Link>, and the wider Greater Vancouver region.
           </p>
           <div className="space-y-3">
             {[
@@ -356,16 +379,7 @@ export default function CRMImplementation() {
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>
           <div className="space-y-6">
-            {[
-              { q: 'Which CRM should I choose — HubSpot, Salesforce, or Zoho?', a: 'It depends on process complexity, administration capacity, data, integrations, reporting, and budget. Discovery compares the supported options before a recommendation is made.' },
-              { q: 'Do you work with CRMs other than HubSpot?', a: 'Yes. Emergent Logic implements and cleans up HubSpot, GoHighLevel, Salesforce, Zoho CRM and Odoo, and can support other CRMs. We recommend the tool that fits the team, not the other way round.' },
-              { q: 'How long does CRM implementation actually take?', a: 'Timing depends on the number of pipelines, integrations, migration complexity, stakeholder availability, testing, and acceptance criteria. The proposed delivery plan and dependencies are documented before work starts. Data volume and quality matter too: more sources, duplicates, and relationships mean more cleanup and test imports before migration. Team size and the number of roles shape permissions, review cycles, and how much training is needed before launch.' },
-              { q: 'What does CRM implementation cost in Canada?', a: 'Pricing is confirmed after discovery. The written proposal defines the deliverables, exclusions, dependencies, approval points, and commercial terms before work begins.' },
-              { q: 'Will my team actually use the CRM after launch?', a: 'No consultant can guarantee adoption. The implementation is designed around daily user workflows and can include role-based training, usage checks, and a documented adoption plan to reduce avoidable friction.' },
-              { q: 'Do you migrate data from our old CRM or spreadsheets?', a: 'Data migration can be included when scoped. The plan covers export, field mapping, deduplication, validation, test imports, rollback, and final approval before production migration.' },
-              { q: 'What happens after launch?', a: 'The proposal defines any post-launch support, monitoring, documentation, and training included in the engagement. Ongoing administration or additional changes are scoped separately when needed.' },
-              { q: 'Do you work with companies outside of British Columbia?', a: 'Yes. Emergent Logic is based in Surrey, BC, and offers remote delivery across Canada and for selected US engagements when platform, scope, and compliance requirements fit.' },
-            ].map((item, i) => (
+            {faqs.map((item, i) => (
               <div key={i} className="bg-white p-6 rounded-xl border">
                 <h3 className="font-bold text-gray-900 mb-2">{item.q}</h3>
                 <p className="text-gray-600">{item.a}</p>
@@ -438,6 +452,7 @@ export default function CRMImplementation() {
               <p className="text-gray-600 text-sm">Salesforce vs HubSpot vs Zoho (2026)</p>
             </Link>
           </div>
+          <p className="mt-8 text-sm text-gray-500">Page reviewed December 2026.</p>
         </div>
       </section>
 
