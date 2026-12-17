@@ -154,7 +154,7 @@ const jsonLd = {
       name: 'CRM Consultant Vancouver | Setup & Cleanup',
       description: metadata.description,
       inLanguage: 'en-CA',
-      dateModified: '2026-09-16',
+      dateModified: '2026-12-17',
       isPartOf: { '@id': 'https://www.emergent-logic.ca/#website' },
       about: { '@id': `${canonicalUrl}#service` },
       primaryImageOfPage: {
@@ -390,7 +390,7 @@ export default function CrmConsultantVancouver() {
             This guide is directional. A platform recommendation is made only after the required workflow, data, integrations and administration model are understood.
           </p>
           <p className="mt-2 text-sm text-[#667085]">
-            Using or considering GoHighLevel? See <Link href="/gohighlevel-consultant-vancouver" className="font-semibold text-[#4B37C8] hover:underline">GoHighLevel consulting in Vancouver</Link>.
+            If texting, booking and follow-up automation matter most, compare <Link href="/gohighlevel-consultant-vancouver" className="font-semibold text-[#4B37C8] hover:underline">GoHighLevel consulting in Vancouver</Link>.
           </p>
         </div>
       </section>
@@ -432,7 +432,7 @@ export default function CrmConsultantVancouver() {
           </div>
           <div className="space-y-4 text-lg leading-relaxed text-white/80">
             <p>
-              Emergent Logic is based in <Link href="/crm-consultant-surrey-bc" className="underline underline-offset-4 hover:text-white">Surrey</Link> and serves Vancouver, Metro Vancouver and businesses across Canada. Most CRM discovery, configuration, testing and training can happen through calls, shared screens and documented review cycles.
+              Emergent Logic is based in <Link href="/crm-consultant-surrey-bc" className="underline underline-offset-4 hover:text-white">Surrey</Link> and serves Vancouver, Metro Vancouver and businesses across Canada. This page also serves Tri-Cities businesses in Coquitlam, Port Coquitlam and Port Moody. Most CRM discovery, configuration, testing and training can happen through calls, shared screens and documented review cycles.
             </p>
             <p>
               Local does not mean claiming a Vancouver office. It means working in the same time zone, understanding the constraints of Canadian small and growing businesses, and defining when an in-person session is actually useful.

@@ -41,7 +41,7 @@ const reasons = [
 
 const faqs = [
   { q: 'How much does a Salesforce consultant cost in Surrey, BC?', a: 'Salesforce consulting costs depend on whether you need cleanup, optimization, migration, or a new implementation. Emergent Logic scopes projects up front so you understand the likely budget before work begins.' },
-  { q: 'How long does Salesforce implementation take?', a: 'Timing depends on the agreed scope, data condition, custom objects, automation, integrations, stakeholder availability, and acceptance criteria. The delivery plan and dependencies are documented before work begins.' },
+  { q: 'How long does Salesforce implementation take?', a: 'It depends on what the Salesforce org already holds. A Surrey team cleaning up an existing Sales Cloud org with a few custom objects and flows is a different job from a first-time rollout that moves records out of spreadsheets. We inventory the org (objects, flows, validation rules, integrations and data quality) during discovery, then put the phases, testing (in a sandbox where your Salesforce edition includes one) and sign-off points in the written plan before any work starts.' },
   { q: 'Can you compare Salesforce with HubSpot?', a: 'Yes. A platform-fit review can compare process complexity, administration capacity, data, integrations, reporting, licensing, and governance requirements before a recommendation is made.' },
 ];
 

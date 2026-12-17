@@ -153,7 +153,7 @@ export default function CRMIntegration() {
       <section className="border-y border-[#DFE3F5] bg-[#FBFBFF] py-12" aria-labelledby="implementation-or-integration">
         <div className="container mx-auto max-w-4xl px-4">
           <h2 id="implementation-or-integration" className="mb-4 text-3xl font-bold text-[#1E3A5F]">Do we need CRM implementation or integration?</h2>
-          <p className="leading-7 text-[#475467]">CRM implementation defines how the system should operate: records, stages, ownership, permissions and reporting. Integration moves agreed data between systems. If the CRM structure or data is unreliable, settle those decisions before connecting more tools. A project can include both, with separate requirements and acceptance checks. See our <Link href="/services/crm-implementation" className="font-semibold text-[#4B37C8] underline underline-offset-4">CRM implementation service</Link> for the foundation work.</p>
+          <p className="leading-7 text-[#475467]">CRM implementation defines how the system should operate: records, stages, ownership, permissions and reporting. Integration moves agreed data between systems. If the CRM structure or data is unreliable, settle those decisions before connecting more tools. A project can include both, with separate requirements and acceptance checks. See our <Link href="/services/crm-implementation" className="font-semibold text-[#4B37C8] underline underline-offset-4">CRM implementation services</Link> for the foundation work.</p>
         </div>
       </section>
 

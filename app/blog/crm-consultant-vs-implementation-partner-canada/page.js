@@ -197,7 +197,7 @@ export default function Post() {
               </p>
 
               <p>
-                For many Canadian SMBs, a phased engagement that connects consulting and implementation can reduce ambiguity. If your business is in the Greater Vancouver area, our <Link href="/crm-consultant-coquitlam" className="text-violet-600 hover:underline">CRM consultant Coquitlam</Link> page walks through what local engagements look like.
+                For many Canadian SMBs, a phased engagement that connects consulting and implementation can reduce ambiguity. If your business is in the Greater Vancouver area, our <Link href="/crm-consultant-vancouver" className="text-violet-600 hover:underline">CRM consultant Coquitlam</Link> page walks through what local engagements look like.
               </p>
 
               <p>

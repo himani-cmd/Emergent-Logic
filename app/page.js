@@ -521,7 +521,7 @@ function LocalTrustSection() {
     { city: 'Vancouver, BC', href: '/hubspot-consultant-vancouver' },
     { city: 'Abbotsford, BC', href: '/crm-consultant-abbotsford' },
     { city: 'Langley, BC', href: '/crm-consultant-langley' },
-    { city: 'Coquitlam, BC', href: '/crm-consultant-coquitlam' },
+    { city: 'Coquitlam, BC', href: '/crm-consultant-vancouver' },
   ];
 
   return (
