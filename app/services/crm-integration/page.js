@@ -196,7 +196,7 @@ export default function CRMIntegration() {
             {[
               { title: 'Native Integrations', desc: 'A native connector can be appropriate when it covers the required objects, fields, sync direction, error visibility, and access controls. Connector limits and ownership are reviewed before selection.' },
               { title: 'Middleware (Zapier, Make, n8n, Tray)', desc: 'Middleware can support multi-step workflows and transformations without a custom application. The design still needs validation, duplicate controls, retries, logging, alerts, and a named owner.' },
-              { title: 'Custom API Integrations', desc: 'When neither native nor middleware fits &mdash; usually because of complex business logic, high data volume, or real-time requirements &mdash; we build custom integrations against the CRM API directly. These are scoped carefully and documented so they survive team changes.' },
+              { title: 'Custom API Integrations', desc: 'When neither native nor middleware fits — usually because of complex business logic, high data volume, or real-time requirements — we build custom integrations against the CRM API directly. These are scoped carefully and documented so they survive team changes.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 p-6 rounded-xl border">
                 <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
@@ -328,7 +328,7 @@ export default function CRMIntegration() {
           <div className="space-y-3">
             {[
               'CRM-native thinking: every integration designed around the CRM as the source of truth',
-              'Right tool for the job: native, middleware, or custom &mdash; we pick what fits, not what we sell',
+              'Right tool for the job: native, middleware, or custom — we pick what fits, not what we sell',
               'Error handling, retries, logging, and alerting defined according to operational risk',
               'Architecture and runbook deliverables defined in the written scope',
               'Platform fit confirmed across HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and supported connected systems',
