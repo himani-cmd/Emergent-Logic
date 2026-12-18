@@ -93,7 +93,7 @@ const faqs = [
   {
     q: 'Which CRMs can you build automation in?',
     a: 'HubSpot, GoHighLevel, Salesforce, Zoho CRM, Odoo and other CRMs. The approach depends on the licensed products, permissions, data model, and confirmed workflow requirements.',
-    node: <>HubSpot, <Link href="/services/gohighlevel-implementation" className="text-purple-700 underline hover:text-purple-900">GoHighLevel</Link>, Salesforce, Zoho CRM, Odoo and other CRMs. The approach depends on the licensed products, permissions, data model, and confirmed workflow requirements.</>,
+    node: <>HubSpot, <Link href="/services/gohighlevel-implementation" className="text-purple-700 underline hover:text-purple-900">GoHighLevel</Link>, Salesforce, <Link href="/services/zoho-crm-implementation" className="text-purple-700 underline hover:text-purple-900">Zoho CRM</Link>, <Link href="/services/odoo-implementation" className="text-purple-700 underline hover:text-purple-900">Odoo</Link> and other CRMs. The approach depends on the licensed products, permissions, data model, and confirmed workflow requirements.</>,
   },
   {
     q: 'Do you work with teams in Vancouver and across Canada?',

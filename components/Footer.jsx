@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
 
-import { navMenus } from '@/lib/siteNav';
+import { footerPlatformLinks, navMenus } from '@/lib/siteNav';
 
 // Footer: same four groups as the header, shorter (website brief 2026-10-09).
 const footerGroups = [
@@ -18,7 +18,11 @@ const footerGroups = [
       { name: 'AI automation consulting', href: '/services/ai-automation-consulting' },
     ],
   },
-  ...['platforms', 'industries'].map((key) => {
+  {
+    title: navMenus.find((m) => m.key === 'platforms').title,
+    links: footerPlatformLinks.map((l) => ({ name: l.title, href: l.href })),
+  },
+  ...['industries'].map((key) => {
     const menu = navMenus.find((m) => m.key === key);
     return { title: menu.title, links: menu.links.map((l) => ({ name: l.title, href: l.href })) };
   }),
