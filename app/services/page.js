@@ -161,7 +161,7 @@ export default function ServicesHub() {
       <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4 max-w-5xl">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">Platforms we work with</h2>
-          <p className="text-gray-700">HubSpot · Salesforce · Zoho · Odoo · GoHighLevel · Zapier · Make · Celigo · Boomi</p>
+          <p className="text-gray-700"><Link href="/services/hubspot-consulting" className="text-violet-700 underline hover:text-violet-900">HubSpot</Link> · <Link href="/services/salesforce-consulting" className="text-violet-700 underline hover:text-violet-900">Salesforce</Link> · <Link href="/services/zoho-crm-implementation" className="text-violet-700 underline hover:text-violet-900">Zoho</Link> · <Link href="/services/odoo-implementation" className="text-violet-700 underline hover:text-violet-900">Odoo</Link> · <Link href="/services/gohighlevel-implementation" className="text-violet-700 underline hover:text-violet-900">GoHighLevel</Link> · Zapier · Make · Celigo · Boomi</p>
         </div>
       </section>
 

@@ -34,11 +34,11 @@ const setup = [
   ['Dashboards by product line, territory and rep', 'Reports built on the fields your team actually fills in, so the pipeline can be read by product line, territory or rep.'],
 ];
 const platforms = [
-  ['HubSpot', 'Usually a strong choice for marketing-led B2B teams that want a shared inbox and straightforward reporting.'],
-  ['Salesforce', 'Usually suits complex territories, large catalogues and custom processes, with more configuration to maintain.'],
-  ['Zoho CRM', 'Usually a cost-conscious option, especially for teams that already run other Zoho apps.'],
-  ['Odoo', 'Usually suits companies that want CRM, sales, inventory and accounting in one system.'],
-  ['GoHighLevel', 'Usually a better fit for appointment- and SMS-led sales than for quote-and-reorder B2B.'],
+  ['HubSpot', 'Usually a strong choice for marketing-led B2B teams that want a shared inbox and straightforward reporting.', '/services/hubspot-consulting'],
+  ['Salesforce', 'Usually suits complex territories, large catalogues and custom processes, with more configuration to maintain.', '/services/salesforce-consulting'],
+  ['Zoho CRM', 'Usually a cost-conscious option, especially for teams that already run other Zoho apps.', '/services/zoho-crm-implementation'],
+  ['Odoo', 'Usually suits companies that want CRM, sales, inventory and accounting in one system.', '/services/odoo-implementation'],
+  ['GoHighLevel', 'Usually a better fit for appointment- and SMS-led sales than for quote-and-reorder B2B.', '/services/gohighlevel-implementation'],
 ];
 const decisions = [
   ['Which records sync', 'Accounts, contacts, products, price lists, quotes, orders and invoices. Start with the few that people use every day.'],
@@ -102,7 +102,7 @@ export default function ManufacturingDistribution() {
     <section className="bg-white py-16"><div className="container mx-auto max-w-4xl px-4">
       <h2 className="text-3xl font-bold text-[#1E3A5F]">Which CRM software suits a manufacturing company?</h2>
       <p className="mt-4 leading-8 text-[#667085]">There is no single answer. These are general leanings, not rankings, and the right choice depends on your process, your team and the systems you already run.</p>
-      <div className="mt-8 divide-y divide-[#DFE3F5]">{platforms.map(([name,text])=><article key={name} className="py-5"><h3 className="text-xl font-bold text-[#1E3A5F]">{name}</h3><p className="mt-2 leading-7 text-[#667085]">{text}</p></article>)}</div>
+      <div className="mt-8 divide-y divide-[#DFE3F5]">{platforms.map(([name,text,href])=><article key={name} className="py-5"><h3 className="text-xl font-bold text-[#1E3A5F]"><Link href={href} className="underline decoration-[#4B37C8]/40 underline-offset-4 hover:text-[#4B37C8]">{name}</Link></h3><p className="mt-2 leading-7 text-[#667085]">{text}</p></article>)}</div>
       <p className="mt-6 leading-7 text-[#475467]">We recommend the platform that fits your process, including the one you already have. For a side-by-side look, read <Link href="/blog/salesforce-vs-hubspot-vs-zoho-canada-2026" className="font-semibold text-[#4B37C8] underline">Salesforce vs HubSpot vs Zoho in Canada</Link>.</p>
     </div></section>
     <section className="py-16"><div className="container mx-auto max-w-4xl px-4">
